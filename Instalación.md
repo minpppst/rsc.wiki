@@ -1,4 +1,4 @@
-Instalar servidor Apache con PHP 5.4+
+## Instalar los requisitos del sistema
 
 **Debian/Ubuntu**
 
