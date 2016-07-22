@@ -1,5 +1,3 @@
-## Instalación
-
 Instalar servidor Apache con PHP 5.4+
 
 **Debian/Ubuntu**
