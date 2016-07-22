@@ -24,3 +24,9 @@
 **Composer**
 
 Seguir las instrucciones de la página para [descargar e instalar composer](https://getcomposer.org/download/)
+
+**Git**
+
+```bash
+~$ sudo apt-get install git
+```
