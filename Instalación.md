@@ -30,3 +30,7 @@ Seguir las instrucciones de la página para [descargar e instalar composer](http
 ```bash
 ~$ sudo apt-get install git
 ```
+
+**Yii**
+
+Seguir las instrucciones de la página para [descargar e instalar Yii2](http://www.yiiframework.com/doc-2.0/guide-start-installation.html)
